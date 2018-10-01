@@ -5,19 +5,19 @@ Pedalino use Arduino Mega as USB to Serial adapter (technally is a serial passth
 
 # PlatformIO procedure
 
-1. From Pedalino menu select Options->Firmware Update.
-2. Press and hold Flash button 
-3. Press and release Reset button
-4. Release Flash button (the ESP01S builtin led will flash shortly)
-5. In Visual Studio Code run the following command from View->Command Palette (Ctrl+Shift+P)
+1. From Pedalino menu select _Options->Firmware Update_
+2. Press and hold **Flash** button 
+3. Press and release **Reset** button
+4. Release **Flash** button (the ESP01S built-in led will flash shortly)
+5. In Visual Studio Code run the following command from _View->Command Palette_ (Ctrl+Shift+P)
    - PlatformIO: Upload
-6. When requested select the COM port used by Arduino Mega or modify platformio.ini
+6. When requested select the COM port used by Arduino Mega or modify `platformio.ini`
 
 Parameter|Value
 -----|-----
-upload_port|Arduino Mega COM port
-upload_speed|115200
-upload_resetmethod|none
+`upload_port`|Arduino Mega COM port
+`upload_speed`|115200
+`upload_resetmethod`|none
 
 # Arduino IDE
 
