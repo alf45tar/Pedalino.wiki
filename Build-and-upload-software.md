@@ -1,4 +1,4 @@
-# PlatformIO (recommended)
+### PlatformIO (recommended)
 
 [PlatformIO](https://platformio.org) is the recommended IDE for Pedalino build and upload.
 
@@ -11,6 +11,6 @@
 
 That's all folks.
 
-# Arduino IDE
+### Arduino IDE
 
 [Arduino IDE](https://www.arduino.cc/en/Guide/Environment) can be used for Pedalino build and upload but it requires more manual steps for libraries installation.
