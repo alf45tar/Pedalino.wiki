@@ -11,9 +11,7 @@ Pedalino use Arduino Mega as USB to Serial adapter (technally is a serial passth
 4. Release Flash button (the ESP01S builtin led will flash shortly)
 5. In Visual Studio Code run the following command from View->Command Palette (Ctrl+Shift+P)
    - PlatformIO: Upload
-6. When requested select the COM port of Arduino Mega or modify platformio.ini
-
-# Arduino IDE
+6. When requested select the COM port used by Arduino Mega or modify platformio.ini
 
 Parameter|Value
 -----|-----
@@ -21,6 +19,9 @@ upload_port|Arduino Mega COM port
 upload_speed|115200
 upload_resetmethod|none
 
-If you use PlatformIO just set your COM port into platformio.ini.
+# Arduino IDE
+
+![](https://github.com/alf45tar/Pedalino/blob/master/images/arduino-ide-esp8266-flash-options.png)
+
 
 USB to Serial adapter mode is required just for the first firmware update. Once connected to WiFi the ESP-01S module can be updated connecting your browser to <http://pedalino.local/update>.
