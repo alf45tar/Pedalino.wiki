@@ -1,6 +1,6 @@
 ESP-01S module is usually shipped with AT-Command firmware and flashing a new firmware requires an USB to Serial adapter as outlined [here](https://arduino-esp8266.readthedocs.io/en/latest/boards.html#minimal-hardware-setup-for-bootloading-and-usage).
 
-Pedalino can upload firmare to ESP-01S without any additonal hardware or hardware modification.
+You can upload firmare to ESP-01S without any hardware addition or modification.
 Pedalino use Arduino Mega as USB to Serial adapter (technally is a serial passthrough between Serial and Serial3 ports).
 
 # PlatformIO procedure
