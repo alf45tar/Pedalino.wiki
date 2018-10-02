@@ -3,13 +3,18 @@ ESP-01S module is usually shipped with AT-Command firmware and flashing a new fi
 You can upload firmare to ESP-01S without any hardware addition or modification.
 Pedalino use Arduino Mega as USB to Serial adapter (technally is a serial passthrough between Serial and Serial3 ports).
 
-# PlatformIO procedure
+### Preliminary operations
 
 1. From Pedalino menu select _Options->Firmware Update_
 2. Press and hold **Flash** button 
 3. Press and release **Reset** button
 4. Release **Flash** button (the ESP01S built-in led will flash shortly)
-5. In Visual Studio Code run the following command from _View->Command Palette_ (Ctrl+Shift+P)
+
+continue with PlatformIO or Arduino IDE as you prefers.
+
+### PlatformIO
+
+5. Launch Visual Studio Code and run the following command from _View->Command Palette_ (Ctrl+Shift+P)
    - PlatformIO: Upload
 6. When requested select the COM port used by Arduino Mega or modify `platformio.ini`
 
@@ -19,9 +24,13 @@ Parameter|Value
 `upload_speed`|115200
 `upload_resetmethod`|none
 
-# Arduino IDE
+### Arduino IDE
+
+5. Launch Arduino IDE
+6. Set the board parameters as follow
 
 ![](https://github.com/alf45tar/Pedalino/blob/master/images/arduino-ide-esp8266-flash-options.png)
 
+7. Select _Sketch->Upload_ (Ctrl+U)
 
 USB to Serial adapter mode is required just for the first firmware update. Once connected to WiFi the ESP-01S module can be updated connecting your browser to <http://pedalino.local/update>.
