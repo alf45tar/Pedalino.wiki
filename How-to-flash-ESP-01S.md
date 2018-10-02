@@ -15,9 +15,10 @@ Continue with PlatformIO **or** Arduino IDE as you prefer.
 ### PlatformIO
 
 5. Launch Visual Studio Code
-6. Run the following command from _View->Command Palette_ (Ctrl+Shift+P)
+6.  
+7. Run the following command from _View->Command Palette_ (Ctrl+Shift+P)
    - PlatformIO: Upload
-7. When requested select the COM port used by Arduino Mega or modify `platformio.ini`
+8. When requested select the COM port used by Arduino Mega or modify `platformio.ini`
 
 Parameter|Value
 -----|-----
@@ -28,17 +29,18 @@ Parameter|Value
 ### Arduino IDE
 
 5. Launch Arduino IDE
-6. Set the board parameters as follow
+6. Load `PedalinoESP` sketch
+7. Set the board parameters as follow
 
 ![](https://github.com/alf45tar/Pedalino/blob/master/images/arduino-ide-esp8266-flash-options.png)
 
-7. Select _Sketch->Upload_ (Ctrl+U)
+8. Select _Sketch->Upload_ (Ctrl+U)
 
 ### Post upload operations
 
-8. Reset Arduino Mega
-9. Reset ESP01S
-10. Enjoy your Pedalino
+9. Reset Arduino Mega
+10. Reset ESP01S
+11. Enjoy your Pedalino
 
 
 >USB to Serial adapter mode is required just for the first firmware update. Once connected to WiFi the ESP-01S module can be updated connecting your browser to <http://pedalino.local/update>.
