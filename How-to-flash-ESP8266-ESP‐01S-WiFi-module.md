@@ -14,11 +14,13 @@ Continue with PlatformIO **or** Arduino IDE as you prefer.
 
 ### PlatformIO
 
-5. Launch Visual Studio Code
-6.  
-7. Run the following command from _View->Command Palette_ (Ctrl+Shift+P)
-   - PlatformIO: Upload
-8. When requested select the COM port used by Arduino Mega or modify `platformio.ini`
+- Install [PlatformIO IDE for VSCode](https://platformio.org/install/ide?install=vscode)
+- Run the following commands from View->Command Palette (Ctrl+Shift+P)
+    - Git: Clone
+    - You will be asked for the URL of the remote repository (<https://github.com/alf45tar/Pedalino>) and the parent directory under which to put the local repository.
+    - PlaftormIO: Build
+    - PlatformIO: Upload
+- When requested select the COM port used by Arduino Mega or modify `platformio.ini`
 
 Parameter|Value
 -----|-----
