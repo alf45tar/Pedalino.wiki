@@ -5,10 +5,16 @@ Pedalino uses Arduino Mega as USB to Serial adapter (technally is a serial passt
 
 ### Preliminary operations to activate USB to Serial adapter mode
 
-- From Pedalino menu select _Options->Firmware Update_
-- Press and hold **Flash** button 
-- Press and release **Reset** button
-- Release **Flash** button (the ESP01S built-in led will flash shortly)
+- Boot Arduino in serial passthrough mode
+  - Press and hold **Reset** button on LCD Keypad Shield
+  - Press **Right** button
+  - Release **Right** when one or more # sign appear on LCD
+  - Release **Reset** button
+
+- Boot ESP-01S in flash mode
+  - Press and hold **Flash** button
+  - Press and release **Reset** button
+  - Release **Flash** button (the ESP01S built-in led will flash shortly)
 
 Continue with PlatformIO **or** Arduino IDE as you prefer.
 
