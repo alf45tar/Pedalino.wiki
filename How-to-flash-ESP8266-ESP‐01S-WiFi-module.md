@@ -1,14 +1,14 @@
 ESP-01S module is usually shipped with AT-Command firmware and flashing a new firmware requires an USB to Serial adapter as outlined [here](https://arduino-esp8266.readthedocs.io/en/latest/boards.html#minimal-hardware-setup-for-bootloading-and-usage).
 
-You can upload firmware to ESP-01S without any hardware addition or modification.
+Pedalino can upload firmware to ESP-01S without any hardware addition or modification.
 Pedalino uses Arduino Mega as USB to Serial adapter (bidirectional serial passthrough between Serial and Serial3 ports).
 
-### Preliminary operations to activate USB to Serial adapter mode
+### Preliminary operations
 
 - Boot Arduino in serial passthrough mode
-  - Press and hold **Right** button on LCD Keypad Shield
-  - Press and release **Reset** button
-  - Release **Right** when one or more # sign appear on LCD
+  - Press and hold **RIGHT** button on _LCD Keypad Shield_
+  - Press and release **RST** button
+  - Release **RIGHT** when one or more # sign appear on LCD
 
 - Boot ESP-01S in flash mode
   - Press and hold **Flash** button
@@ -24,14 +24,8 @@ Continue with PlatformIO **or** Arduino IDE as you prefer.
     - Git: Clone
     - You will be asked for the URL of the remote repository (<https://github.com/alf45tar/Pedalino>) and the parent directory under which to put the local repository.
     - PlaftormIO: Build
+    - Open `platformio.ini` and set `upload_port` in `[env:esp01_1m]` equal to your _Arduino COM port_
     - PlatformIO: Upload
-- When requested select the COM port used by Arduino Mega or modify `platformio.ini`
-
-Parameter|Value
------|-----
-`upload_port`|_Arduino Mega COM port_
-`upload_speed`|115200
-`upload_resetmethod`|none
 
 ### Arduino IDE
 
