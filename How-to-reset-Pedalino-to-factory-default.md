@@ -1,3 +1,3 @@
-1. Press and hold **Right** button on LCD Keypad Shield
-2. Press and release **Reset** button on LCD Keypad Shield
-3. Release **Right** button when Pedalino reboot (about after 10 seconds)
+1. Press and hold **RIGHT** button on _LCD Keypad Shield_
+2. Press and release **RST** button on _LCD Keypad Shield_
+3. Release **RIGHT** button when Pedalino reboot (after about 10 seconds)
